@@ -1,0 +1,8 @@
+{
+  "name": "Deep Dive Australia",
+  "description": "Private luxury scuba diving and marine expeditions across Australia's Great Barrier Reef, Coral Sea, Ribbon Reefs, and SS Yongala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
